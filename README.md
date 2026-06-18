@@ -1,6 +1,6 @@
-# 📝 Registration System
+#  Registration System
 
-## 📌 Project Overview
+##  Project Overview
 
 The **Registration System** is a user management application developed to handle user registration efficiently.
 
@@ -8,7 +8,7 @@ This project allows users to enter their information through a registration form
 
 ---
 
-## 👨‍💻 Developer
+##  Developer
 
 **Developed by: Zahid**
 
@@ -17,18 +17,18 @@ This project allows users to enter their information through a registration form
 
 ---
 
-## 🚀 Features
+##  Features
 
-✅ User Registration Form  
-✅ User Input Validation  
-✅ Clean and Responsive Interface  
-✅ User Data Management  
-✅ Error Handling  
-✅ Simple and User-Friendly Design  
+ User Registration Form  
+  User Input Validation  
+ Clean and Responsive Interface  
+ User Data Management  
+ Error Handling  
+ Simple and User-Friendly Design  
 
----
 
-## 🛠 Technologies Used
+
+##  Technologies Used
 
 - HTML5
 - CSS3
@@ -36,9 +36,7 @@ This project allows users to enter their information through a registration form
 
 *(Add backend/database technologies here if used)*
 
----
-
-## 📂 Project Structure
+##  Project Structure
 
 ```
 Registration-System/
@@ -52,13 +50,13 @@ Registration-System/
 
 ---
 
-## ⚙️ How to Run
+##  How to Run
 
 1. Clone this repository
 
-```
+
 git clone your-repository-link
-```
+
 
 2. Open the project folder
 
@@ -70,9 +68,9 @@ index.html
 
 in your browser.
 
----
 
-## 🎯 Project Workflow
+
+##  Project Workflow
 
 User opens registration page
 
@@ -94,7 +92,7 @@ Registration completed successfully
 
 ---
 
-## 📚 Learning Outcomes
+## Learning Outcomes
 
 Through this project I practiced:
 
@@ -106,7 +104,7 @@ Through this project I practiced:
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Connect with MySQL database
 - Add login system
@@ -116,6 +114,6 @@ Through this project I practiced:
 
 ---
 
-## ⭐ Project Purpose
+##  Project Purpose
 
 The purpose of this project is to build a practical registration system and improve software development skills through real-world implementation.
