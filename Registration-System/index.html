@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Step Registration System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Theme Toggle -->
+    <button id="themeToggle" class="theme-toggle">
+        Dark Mode
+    </button>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <div class="container">
+
+        <!-- Header -->
+        <div class="header">
+            <h1>Multi-Step Registration System</h1>
+            <p>Professional User Registration Dashboard</p>
+        </div>
+
+        <!-- Dashboard Stats -->
+        <div class="stats-container">
+
+            <div class="stat-card">
+                <h3>Total Registrations</h3>
+                <h2 id="totalUsers">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Today's Registrations</h3>
+                <h2 id="todayUsers">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Average Age</h3>
+                <h2 id="averageAge">0</h2>
+            </div>
+
+        </div>
+
+        <!-- Form Card -->
+        <div class="form-card">
+
+            <!-- Progress Steps -->
+            <div class="progress-container">
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+
+                <div class="steps">
+
+                    <div class="step active" id="stepIndicator1">
+                        <span>1</span>
+                        <p>Personal</p>
+                    </div>
+
+                    <div class="step" id="stepIndicator2">
+                        <span>2</span>
+                        <p>Account</p>
+                    </div>
+
+                    <div class="step" id="stepIndicator3">
+                        <span>3</span>
+                        <p>Confirm</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Form -->
+            <form id="registrationForm">
+
+                <!-- STEP 1 -->
+                <div class="form-step active-step" id="step1">
+
+                    <h2>Personal Information</h2>
+
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <input type="text" id="fullName">
+                        <small id="nameError"></small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Age</label>
+                        <input type="number" id="age">
+                        <small id="ageError"></small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Phone Number</label>
+                        <input type="text" id="phone">
+                        <small id="phoneError"></small>
+                    </div>
+
+                    <div class="button-group">
+                        <button type="button" id="next1">
+                            Next
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- STEP 2 -->
+                <div class="form-step" id="step2">
+
+                    <h2>Account Information</h2>
+
+                    <div class="input-group">
+                        <label>Email Address</label>
+                        <input type="email" id="email">
+                        <small id="emailError"></small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Password</label>
+                        <input type="password" id="password">
+                        <small id="passwordError"></small>
+
+                        <div class="strength-container">
+                            <div id="strengthBar"></div>
+                        </div>
+
+                        <p id="strengthText"></p>
+
+                    </div>
+
+                    <div class="input-group">
+                        <label>Confirm Password</label>
+                        <input type="password" id="confirmPassword">
+                        <small id="confirmError"></small>
+                    </div>
+
+                    <div class="button-group">
+
+                        <button type="button" id="back1">
+                            Back
+                        </button>
+
+                        <button type="button" id="next2">
+                            Next
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- STEP 3 -->
+                <div class="form-step" id="step3">
+
+                    <h2>Confirmation</h2>
+
+                    <div class="summary-card">
+
+                        <div class="summary-row">
+                            <span>Name:</span>
+                            <span id="summaryName"></span>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Age:</span>
+                            <span id="summaryAge"></span>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Phone:</span>
+                            <span id="summaryPhone"></span>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Email:</span>
+                            <span id="summaryEmail"></span>
+                        </div>
+
+                    </div>
+
+                    <div class="button-group">
+
+                        <button type="button" id="back2">
+                            Back
+                        </button>
+
+                        <button type="submit" id="submitBtn">
+                            Submit Registration
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </form>
+
+        </div>
+
+        <!-- Search & Filter -->
+        <div class="table-section">
+
+            <div class="table-header">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by name..."
+                >
+
+                <button id="sortBtn">
+                    Sort By Date
+                </button>
+
+            </div>
+
+            <!-- Saved Entries Table -->
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Phone</th>
+                        <th>Email</th>
+                        <th>Date</th>
+                        <th>Actions</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="userTableBody">
+
+                    <!-- Data inserted by JS -->
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
