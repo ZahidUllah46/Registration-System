@@ -10,7 +10,7 @@ This project allows users to enter their information through a registration form
 
 ##  Developer
 
-**Developed by: Zahid**
+**Developed by: Zahid Ullah **
 
 **Program: BS Software Engineering**  
 **University of Mianwali**
