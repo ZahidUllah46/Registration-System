@@ -6,8 +6,6 @@ The **Registration System** is a user management application developed to handle
 
 This project allows users to enter their information through a registration form with proper validation and structured data handling.
 
----
-
 ##  Developer
 
 **Developed by: Zahid Ullah **
@@ -36,9 +34,8 @@ This project allows users to enter their information through a registration form
 
 *(Add backend/database technologies here if used)*
 
-##  Project Structure
+### Project Structure
 
-```
 Registration-System/
 
 │
@@ -102,7 +99,6 @@ Through this project I practiced:
 - User interface design
 - Frontend development concepts
 
----
 
 ##  Future Improvements
 
@@ -112,7 +108,7 @@ Through this project I practiced:
 - Add admin dashboard
 - Improve security features
 
----
+
 
 ##  Project Purpose
 
